@@ -1,0 +1,10 @@
+# Ignore tất cả file
+*
+
+# Nhưng KHÔNG ignore thư mục (để Git có thể duyệt vào)
+!*/
+*/.git/
+# Cho phép file Python
+!*.py
+!.gitignore
+!README.md
